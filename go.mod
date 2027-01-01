@@ -5,7 +5,7 @@ go 1.27.1
 require (
 	github.com/bogem/id3v2/v2 v2.1.4
 	github.com/stretchr/testify v1.12.1
-	github.com/wailsapp/wails/v2 v2.17.1
+	github.com/wailsapp/wails/v2 v2.17.6
 )
 
 require (
